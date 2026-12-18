@@ -1,0 +1,6 @@
+{
+  "name": "Alex Music Studio",
+  "description": "Official artist portfolio, real pro audio mixing console, unified-stage studio gallery, and direct contact hub for Alex Shreesh (Alex Music Studio) in New Baneshwor, Kathmandu, Nepal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

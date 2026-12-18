@@ -1,0 +1,192 @@
+<resources>
+    <string name="app_name">Alex Music Studio</string>
+
+    <!-- Brand & Identity -->
+    <string name="brand_artist_name">ALEX SHREESH</string>
+    <string name="brand_studio_aka">AKA ALEX MUSIC STUDIO</string>
+    <string name="brand_tagline">Future-Forward Sound Engineering, Vocal Production &amp; Sonic Direction</string>
+    <string name="brand_location_full">New Baneshwor, Kathmandu, Nepal</string>
+    <string name="brand_location_short">Kathmandu, Nepal</string>
+    <string name="brand_coordinates">27.6889° N · 85.3356° E</string>
+    <string name="brand_phone_display">9700188640</string>
+    <string name="brand_phone_intl">+977 9700188640</string>
+    <string name="brand_email">alexshreesh68@gmail.com</string>
+    <string name="brand_kicker">OFFICIAL STUDIO PRESENTATION</string>
+    <string name="brand_footer_note">Crafted at Alex Music Studio · New Baneshwor, Kathmandu</string>
+
+    <!-- Navigation -->
+    <string name="nav_studio">Studio</string>
+    <string name="nav_midi">MIDI</string>
+    <string name="nav_mixer">Mixer</string>
+    <string name="nav_gallery">Gallery</string>
+    <string name="nav_contact">Contact</string>
+    <string name="layout_desktop_mode">Desktop</string>
+    <string name="layout_mobile_mode">Mobile</string>
+    <string name="layout_toggle_cd">Switch between desktop landscape and mobile portrait view</string>
+
+    <!-- YouTube Songs -->
+    <string name="yt_kicker">YOUTUBE RELEASES</string>
+    <string name="yt_title">Featured Tracks &amp; Videos</string>
+    <string name="yt_subtitle">Watch Alex Shreesh on YouTube or paste your 3 direct video links to play right inside the studio player.</string>
+    <string name="yt_edit_songs">Edit 3 Links</string>
+    <string name="yt_play_inline">Play Video</string>
+    <string name="yt_watch_youtube">Open YouTube</string>
+    <string name="yt_add_link">Paste Link</string>
+    <string name="yt_close_player">Close Player</string>
+    <string name="yt_sheet_title">Manage 3 YouTube Songs</string>
+    <string name="yt_sheet_desc">Paste any YouTube watch, share (youtu.be), or Shorts URL to embed and play each track directly here.</string>
+    <string name="yt_song_title_label">Song Title</string>
+    <string name="yt_song_url_label">YouTube URL or Video ID</string>
+    <string name="yt_song_url_placeholder">https://youtu.be/... or youtube.com/watch?v=...</string>
+    <string name="yt_save_songs">Save 3 Songs</string>
+    <string name="yt_songs_saved">YouTube songs updated</string>
+    <string name="yt_ready_embed">EMBED READY</string>
+    <string name="yt_search_mode">YOUTUBE SEARCH</string>
+
+    <!-- MIDI Studio -->
+    <string name="midi_kicker">LIVE INSTRUMENT LAB</string>
+    <string name="midi_title">Guitar &amp; Piano MIDI Studio</string>
+    <string name="midi_subtitle">Play multi-touch polyphonic piano chords, strum the 6-string guitar, record loops, or connect a USB/Bluetooth MIDI keyboard.</string>
+    <string name="midi_mode_piano">Piano</string>
+    <string name="midi_mode_guitar">Guitar</string>
+    <string name="midi_mode_dual">Dual</string>
+    <string name="midi_sustain">Sustain</string>
+    <string name="midi_chord_assist">Chords</string>
+    <string name="midi_octave">OCT</string>
+    <string name="midi_fret">FRET</string>
+    <string name="midi_strum_hint">STRUM</string>
+    <string name="midi_record">Rec</string>
+    <string name="midi_stop_rec">Stop</string>
+    <string name="midi_play_loop">Play</string>
+    <string name="midi_clear_loop">Clear</string>
+    <string name="midi_backing_beat">Backing Beat</string>
+    <string name="midi_metronome">Click</string>
+    <string name="midi_touch_ready">TOUCH &amp; USB MIDI</string>
+    <string name="midi_volume">LEVEL</string>
+    <string name="midi_reverb">SPACE</string>
+
+    <!-- Home / Presentation -->
+    <string name="hero_cta_mixer">Launch Mixer</string>
+    <string name="hero_cta_book">Book Studio</string>
+    <string name="stat_engine_value">44.1 kHz</string>
+    <string name="stat_engine_label">LIVE DSP ENGINE</string>
+    <string name="stat_console_value">6-CH PRO</string>
+    <string name="stat_console_label">STEM CONSOLE</string>
+    <string name="stat_city_value">KTM · NP</string>
+    <string name="stat_city_label">NEW BANESHWOR</string>
+
+    <string name="about_kicker">ABOUT THE ARTIST</string>
+    <string name="about_title">Where Emotion Meets Precision</string>
+    <string name="about_body">Alex Shreesh is a singer, music producer, and audio engineer based in New Baneshwor, Kathmandu. At Alex Music Studio, every vocal take, beat arrangement, and final master blends raw musical soul with clean, futuristic studio architecture — built for artists ready to sound unmistakable on every speaker.</string>
+    <string name="about_pill_vocals">Vocalist</string>
+    <string name="about_pill_producer">Producer</string>
+    <string name="about_pill_engineer">Mix Engineer</string>
+
+    <string name="setup_kicker">REAL STUDIO SETUP</string>
+    <string name="setup_title">Acoustic &amp; Signal Architecture</string>
+    <string name="setup_subtitle">Explore the production spaces and real audio workflow inside Alex Music Studio.</string>
+
+    <string name="lookbook_kicker">UNIFIED STUDIO STAGE</string>
+    <string name="lookbook_title">Visual Showcase</string>
+    <string name="lookbook_view_all">View All</string>
+
+    <string name="services_kicker">STUDIO SERVICES</string>
+    <string name="services_title">Built For Your Next Release</string>
+    <string name="services_tap_hint">Tap a service to start a studio booking inquiry.</string>
+    <string name="services_inquire">Inquire</string>
+
+    <!-- Mixer -->
+    <string name="mixer_kicker">PRO AUDIO CONSOLE</string>
+    <string name="mixer_title">Mixing &amp; Mastering Desk</string>
+    <string name="mixer_mode_stems">Live Stems</string>
+    <string name="mixer_mode_local">My Audio</string>
+    <string name="mixer_tab_channels">Channels</string>
+    <string name="mixer_tab_master_fx">EQ &amp; FX</string>
+    <string name="mixer_bpm_label">TEMPO</string>
+    <string name="mixer_master_label">MASTER</string>
+    <string name="mixer_import_track">Import Audio Track</string>
+    <string name="mixer_change_track">Change Track</string>
+    <string name="mixer_no_track_title">No local track loaded</string>
+    <string name="mixer_no_track_desc">Pick any MP3, WAV, M4A, or audio file from your device to audition with live EQ, Bass Boost, Reverb, and stereo pan.</string>
+    <string name="mixer_reset">Reset</string>
+    <string name="mixer_save">Save Mix</string>
+    <string name="mixer_saved_msg">Mixer preset saved locally</string>
+    <string name="mixer_reset_msg">Console reset to studio defaults</string>
+    <string name="mixer_eq_title">5-Band Master EQ</string>
+    <string name="mixer_fx_title">Master FX &amp; Dynamics</string>
+    <string name="mixer_reverb">REVERB</string>
+    <string name="mixer_delay">DELAY</string>
+    <string name="mixer_warmth">WARMTH</string>
+    <string name="mixer_bass_boost">BASS</string>
+    <string name="mixer_limiter">SOFT LIMITER</string>
+    <string name="mixer_book_cta">Book Mix With This Vibe</string>
+    <string name="mixer_double_tap_hint">Drag faders or knobs · Double-tap any control to reset</string>
+    <string name="mixer_clip">CLIP</string>
+    <string name="mixer_fx_active">HW FX READY</string>
+    <string name="mixer_fx_fallback">VOLUME &amp; PAN</string>
+    <string name="mixer_play_cd">Play audio</string>
+    <string name="mixer_pause_cd">Pause audio</string>
+    <string name="mixer_stop_cd">Stop audio</string>
+    <string name="mixer_mute_short">M</string>
+    <string name="mixer_solo_short">S</string>
+    <string name="mixer_pan_short">PAN</string>
+    <string name="mixer_low_short">LO</string>
+    <string name="mixer_mid_short">MID</string>
+    <string name="mixer_high_short">HI</string>
+    <string name="mixer_mini_now_playing">CONSOLE LIVE</string>
+    <string name="mixer_track_error">Unable to open selected audio file</string>
+
+    <!-- Gallery -->
+    <string name="gallery_kicker">ARTIST PORTFOLIO</string>
+    <string name="gallery_title">Studio Gallery</string>
+    <string name="gallery_subtitle">Every frame graded onto the unified Alex Music Studio acoustic stage.</string>
+    <string name="gallery_toggle_unified">Same Studio BG</string>
+    <string name="gallery_toggle_original">Original</string>
+    <string name="gallery_filter_all">All</string>
+    <string name="gallery_filter_studio">Studio</string>
+    <string name="gallery_filter_portrait">Portrait</string>
+    <string name="gallery_filter_style">Style</string>
+    <string name="gallery_filter_art">Art</string>
+    <string name="gallery_close_cd">Close photo viewer</string>
+    <string name="gallery_mode_studio_badge">STUDIO STAGE</string>
+    <string name="gallery_mode_original_badge">ORIGINAL</string>
+
+    <!-- Contact -->
+    <string name="contact_kicker">DIRECT CONNECTION</string>
+    <string name="contact_title">Contact &amp; Booking</string>
+    <string name="contact_subtitle">Reach out directly for vocal sessions, full production, mixing, mastering, or collaborations.</string>
+    <string name="contact_call_label">Call Studio</string>
+    <string name="contact_email_label">Email</string>
+    <string name="contact_whatsapp_label">WhatsApp</string>
+    <string name="contact_location_label">Location</string>
+    <string name="contact_copy_cd">Copy to clipboard</string>
+    <string name="contact_copied">Copied to clipboard</string>
+    <string name="contact_open_maps">Get Directions</string>
+    <string name="contact_social_kicker">SOCIAL MEDIA</string>
+    <string name="contact_social_title">Connect Online</string>
+    <string name="contact_social_edit">Edit Links</string>
+    <string name="contact_social_connected">Connected</string>
+    <string name="contact_social_setup">Tap to add link</string>
+    <string name="contact_social_sheet_title">Manage Social Links</string>
+    <string name="contact_social_sheet_desc">Paste your handle or full profile URL so visitors can jump straight to your real channels.</string>
+    <string name="contact_social_save">Save Links</string>
+    <string name="contact_social_saved">Social links updated</string>
+    <string name="contact_social_placeholder">\@alexshreesh or https://...</string>
+    <string name="contact_social_open_platform">Open</string>
+
+    <string name="booking_kicker">SESSION INQUIRY</string>
+    <string name="booking_title">Book Your Studio Time</string>
+    <string name="booking_name_label">Your Name</string>
+    <string name="booking_contact_label">Your Phone or Email</string>
+    <string name="booking_message_label">Project Details</string>
+    <string name="booking_service_label">Select Service</string>
+    <string name="booking_include_vibe">Attach active mixer groove &amp; BPM</string>
+    <string name="booking_send_email">Send Email</string>
+    <string name="booking_send_whatsapp">Send WhatsApp</string>
+    <string name="booking_error_name">Please enter your name</string>
+    <string name="booking_error_message">Please share a brief note about your project</string>
+    <string name="contact_no_app_error">No compatible app found on this device</string>
+    <string name="contact_mixer_card_title">Test Our Live Mixing Console</string>
+    <string name="contact_mixer_card_desc">Dial in faders, 5-band EQ, reverb, delay, or load your own track before booking.</string>
+    <string name="contact_mixer_card_cta">Open Console</string>
+</resources>
